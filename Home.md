@@ -1,3 +1,4 @@
+![back pain](https://www.healththoroughfare.com/wp-content/uploads/2017/08/Back-Pain.jpg)
 # Risk factors of back pain:
 
 You will be at the higher risk category if you are an individual:
